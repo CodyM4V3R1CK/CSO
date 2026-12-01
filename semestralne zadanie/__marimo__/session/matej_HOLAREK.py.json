@@ -1,0 +1,292 @@
+{
+  "version": "1",
+  "metadata": {
+    "marimo_version": "0.26.0",
+    "script_metadata_hash": null
+  },
+  "cells": [
+    {
+      "id": "Hbol",
+      "code_hash": "1d0db38904205bec4d6f6f6a1f6cec3e",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "MJUe",
+      "code_hash": "ec8094b24e1a938a7dd451c1805527cc",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "vblA",
+      "code_hash": "05bdc416a64f175842b9943577e3ad53",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "bkHC",
+      "code_hash": "03c2d5d61639433f3e5f4d99fb5e7362",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "lEQa",
+      "code_hash": "63b912aee87d17fcd44750ccc28ef36f",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "PKri",
+      "code_hash": "5ff9ca42ec94d6a409f3aace1ece2507",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Xref",
+      "code_hash": "f9dd5734dee80a415972872e4d58dc02",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "SFPL",
+      "code_hash": "77a301920a2fa51628b70fba3ff8565c",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "BYtC",
+      "code_hash": "00b13d2a45d1f1f531f90312e38a01e7",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "RGSE",
+      "code_hash": "0d477e1e484b7d8b2088b902408e1140",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Kclp",
+      "code_hash": "15338bdaf60ef9b64299b3b9150ac59e",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "emfo",
+      "code_hash": "e2334f3c09015c98cc471447b3060c0d",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Hstk",
+      "code_hash": "d6c7c283965e53b4ac8f8f134ccd6eb7",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "nWHF",
+      "code_hash": "30d004e5d45839a4dad14b378b64cb74",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "iLit",
+      "code_hash": "6d48bb79f6cdbe1f581f7b839e18383f",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "ZHCJ",
+      "code_hash": "22768b1a5574e09393b66bbcc134c81f",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "ROlb",
+      "code_hash": "ef9f1efa6ab5d54dbc433f9cacb4e39e",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "qnkX",
+      "code_hash": "5a48362f9d0f03020b302caec31769ab",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "TqIu",
+      "code_hash": "e485bbfc59120552812dfd87070a53aa",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Vxnm",
+      "code_hash": "413b4cc0076dd662797a4ca77158a052",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "DnEU",
+      "code_hash": "30601421c99f7e10d73ff5f23e0f8e12",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "ulZA",
+      "code_hash": "b7c55408aa64b2a47bba632ce431e607",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "ecfG",
+      "code_hash": "9ca78c7bb66a69ccd063d2235652f624",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "Pvdt",
+      "code_hash": "f77a99f2e1fa784f56033d7e844180d4",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "ZBYS",
+      "code_hash": "ff5892b20c27517247ac609b5c3c4646",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "aLJB",
+      "code_hash": "eab79bb3ffb676cd04c0494dceb4908a",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "nHfw",
+      "code_hash": "2bcde4b573d1ada588d39e6d7cd0e635",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "xXTn",
+      "code_hash": "1d34ecfbd130531dd8f276a00b054a5a",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "AjVT",
+      "code_hash": "b211fc68cde2d5eeee3d74b4868cd48f",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "pHFh",
+      "code_hash": "619499e18b1fec15ac818276349d5e3d",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "NCOB",
+      "code_hash": "2ebc2d91163a91e17b80ca0aac25b44e",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "aqbW",
+      "code_hash": "04a0343e67c3aec991089644e1900fd1",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "TRpd",
+      "code_hash": "ef0401820d12238ddadb9d2291b42f96",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "TXez",
+      "code_hash": "4e29984cc02a3bacde1a187fb260c4f2",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "dNNg",
+      "code_hash": "0a424d836b8e6d61411d1c188cdb750d",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "yCnT",
+      "code_hash": "c717cae71a5e1acf7da99b05ee6b4cd2",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "wlCL",
+      "code_hash": "d43a604bb09002bbe656a7a53f29b677",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "kqZH",
+      "code_hash": "13785453c19e737fa2d58faaa5f32a74",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "wAgl",
+      "code_hash": "d4d414af9baf0183eb528634ae2e92d2",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "rEll",
+      "code_hash": "8e114d8dc4d042096eab725dbc13efdd",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "dGlV",
+      "code_hash": "7ba287c905339f1a34e21294c18427b2",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "SdmI",
+      "code_hash": "eb5cbe4506c096e24f33b1bb5e23f56d",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "lgWD",
+      "code_hash": "17f86bf4a4bd5468ed299c42c4a3b0e1",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "yOPj",
+      "code_hash": "5057b3d21bdebeb6d307016df99d86d3",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "fwwy",
+      "code_hash": "c50f4ddb7134ebe2446d5c2356808adb",
+      "outputs": [],
+      "console": []
+    },
+    {
+      "id": "LJZf",
+      "code_hash": "292301e1b98a1b440b8ed542fbe1e6b7",
+      "outputs": [
+        {
+          "type": "data",
+          "data": {
+            "text/markdown": "<span class=\"markdown prose dark:prose-invert contents\"><hr />\n<h1 id=\"5-zdroje-a-citacie\">5. Zdroje a cit\u00e1cie</h1>\n<ol>\n<li>R. C. Gonzalez, R. E. Woods: <em>Digital Image Processing</em>, 4th ed., Pearson, 2018. Kap. 4 (filtr\u00e1cia vo frekven\u010dnej oblasti: ide\u00e1lny, Butterworthov a Gaussov LPF, ringing, padding).</li>\n<li>A. V. Oppenheim, J. S. Lim: <em>The importance of phase in signals</em>, Proceedings of the IEEE 69(5), 529\u2013541, 1981.</li>\n<li>J. W. Cooley, J. W. Tukey: <em>An algorithm for the machine calculation of complex Fourier series</em>, Mathematics of Computation 19(90), 297\u2013301, 1965.</li>\n<li>S. Butterworth: <em>On the theory of filter amplifiers</em>, Experimental Wireless and the Wireless Engineer 7, 536\u2013541, 1930.</li>\n<li>J. W. Gibbs: <em>Fourier's series</em>, Nature 59, 1899. P\u00f4vodn\u00fd popis Gibbsovho javu.</li>\n<li>A. V. Oppenheim, R. W. Schafer: <em>Discrete-Time Signal Processing</em>, 3rd ed., Pearson, 2010. DFT, veta o posune, kruhov\u00e1 konvol\u00facia.</li>\n<li>S. van der Walt et al.: <em>scikit-image: image processing in Python</em>, PeerJ 2:e453, 2014. Referencia pre <code>skimage.filters.butterworth</code>; testovacie obrazy <code>data.camera()</code> a <code>data.astronaut()</code>.</li>\n<li>P. Virtanen et al.: <em>SciPy 1.0: fundamental algorithms for scientific computing in Python</em>, Nature Methods 17, 261\u2013272, 2020. Referencia pre <code>scipy.ndimage.fourier_gaussian</code>, <code>gaussian_filter</code>.</li>\n<li>C. R. Harris et al.: <em>Array programming with NumPy</em>, Nature 585, 357\u2013362, 2020. Referencia pre <code>numpy.fft</code>.</li>\n<li>J. D. Hunter: <em>Matplotlib: a 2D graphics environment</em>, Computing in Science &amp; Engineering 9(3), 90\u201395, 2007.</li>\n</ol>\n<span class=\"paragraph\">Testovacie obrazy: <code>camera</code> (cameraman, MIT) a <code>astronaut</code> (E. Collins, NASA, public domain) poch\u00e1dzaj\u00fa z bal\u00edka scikit-image.</span>\n<span class=\"paragraph\"><strong>Orient\u00e1cia v k\u00f3de</strong></span>\n<table>\n<thead>\n<tr>\n<th>funkcia</th>\n<th>\u010do rob\u00ed</th>\n<th>sekcia</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td><code>fft1</code>, <code>fft2</code>, <code>ifft2</code></td>\n<td>vlastn\u00e1 radix-2 FFT (bit-reversal + mot\u00fdliky, separabilita)</td>\n<td>2.1</td>\n</tr>\n<tr>\n<td><code>freq</code>, <code>grid</code></td>\n<td>frekvencie v cykloch/pixel a radi\u00e1lna vzdialenos\u0165 <marimo-tex class=\"arithmatex\">||(D(u,v)||)</marimo-tex></td>\n<td>2.1</td>\n</tr>\n<tr>\n<td><code>H_ideal</code>, <code>H_gauss</code>, <code>H_butter</code>, <code>make_H</code></td>\n<td>prenosov\u00e9 funkcie</td>\n<td>2.2</td>\n</tr>\n<tr>\n<td><code>pad_image</code>, <code>lowpass</code></td>\n<td>padding a cel\u00fd filtra\u010dn\u00fd re\u0165azec</td>\n<td>2.2</td>\n</tr>\n<tr>\n<td><code>explorer</code>, <code>get_spec</code></td>\n<td>prieskumn\u00edk filtrov (spektrum sa cachuje, men\u00ed sa len <marimo-tex class=\"arithmatex\">||(H||)</marimo-tex>)</td>\n<td>3.1</td>\n</tr>\n<tr>\n<td><code>mix</code>, <code>phase_amp_view</code></td>\n<td>mie\u0161anie amplit\u00fady a f\u00e1zy dvoch obrazov</td>\n<td>3.3</td>\n</tr>\n<tr>\n<td><code>QUIZ</code>, <code>mo.ui.array</code></td>\n<td>ot\u00e1zky s okam\u017eitou sp\u00e4tnou v\u00e4zbou</td>\n<td>4</td>\n</tr>\n</tbody>\n</table></span>"
+          }
+        }
+      ],
+      "console": []
+    }
+  ]
+}
